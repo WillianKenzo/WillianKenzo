@@ -14,9 +14,9 @@
 
 ## `> sobre mim`
 
-Olá, meu nome é Willian, sou estudante de Engenharia de Software na UniFil, e estou construindo minha base em desenvolvimento de software, com interesse em desenvolvimento Full-stack e também na área de dados.
+Olá! Sou Willian, estudante de Engenharia de Software na UniFil, com interesse em desenvolvimento Full-stack, ciência de dados e Inteligência Artificial.
 
-Gosto de aprender na prática, desenvolver projetos e aprimorar meus conhecimentos constantemente, buscando evoluir minhas habilidades e adquirir experiência na área de tecnologia.
+Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo de Práticas em Informática (NPI), empresa júnior dos cursos de computação da UniFil. Gosto de aprender na prática, desenvolver projetos e explorar novas tecnologias, sempre buscando evoluir e ganhar experiência na área.
 
 - 🎓 Cursando Engenharia de Software
 - 💻 Estudando desenvolvimento de software
@@ -124,6 +124,6 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar meus conheciment
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:1E3A5F,100:0B1426&section=footer&reversal=true&text=Obrigado%20pela%20visita&fontColor=9FB4CE&fontSize=18&fontAlignY=68" width="100%" alt="Rodapé" />
 
-<sub>feito por Willian Kenzo Sant'Anna · em constante evolução</sub>
+<sub>feito por Willian Kenzo Sant'Anna</sub>
 
 </div>
