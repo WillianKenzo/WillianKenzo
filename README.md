@@ -12,9 +12,9 @@
 
 <br/>
 
-## `> sobre_mim`
+## `> sobre mim`
 
-Sou estudante de Engenharia de Software e estou construindo minha base em desenvolvimento de software, com interesse em desenvolvimento Full-stack.
+Olá, meu nome é Willian, sou estudante de Engenharia de Software na UniFil, e estou construindo minha base em desenvolvimento de software, com interesse em desenvolvimento Full-stack e também na área de dados.
 
 Gosto de aprender na prática, desenvolver projetos e aprimorar meus conhecimentos constantemente, buscando evoluir minhas habilidades e adquirir experiência na área de tecnologia.
 
@@ -100,7 +100,6 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar meus conheciment
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-snake.svg" />
-  <img align="center" width="100%" alt="GitHub Snake" src="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-snake.svg" />
 </picture>
 
 </div>
