@@ -1,31 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1426,60:13233F,100:1E3A5F&text=Willian%20Kenzo%20Sant%27Anna&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Engenharia%20de%20Software%20%7C%20Desenvolvedor%20Full-stack&descColor=9FB4CE&descSize=18&descAlignY=60&section=header" width="100%" alt="Banner Willian Kenzo Sant'Anna" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1426,60:13233F,100:1E3A5F&text=Willian%20Kenzo%20Sant%27Anna&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full-stack%20Developer&descColor=9FB4CE&descSize=18&descAlignY=60&section=header" width="100%" alt="Willian Kenzo Sant'Anna Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1100&color=6F9BD1&center=true&vCenter=true&width=640&height=40&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+full-stack+em+forma%C3%A7%C3%A3o;Em+busca+de+novos+desafios+em+tecnologia" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1100&color=6F9BD1&center=true&vCenter=true&width=640&height=40&lines=Software+Engineering+Student;Aspiring+Full-stack+Developer;Always+Looking+for+New+Challenges+in+Tech" alt="Typing animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Estudante-Engenharia%20de%20Software-1E3A5F?style=for-the-badge" alt="Estudante" />
+<img src="https://img.shields.io/badge/Student-Software%20Engineering-1E3A5F?style=for-the-badge" alt="Student" />
 
 </div>
 
 <br/>
 
-## `> sobre mim`
+## `> about me`
 
-Olá! Sou Willian, estudante de Engenharia de Software na UniFil, com interesse em desenvolvimento Full-stack, ciência de dados e Inteligência Artificial.
+Hi! I'm Willian, a Software Engineering student at UniFil, Brazil, interested in Full-stack development, Data Science, and Artificial Intelligence.
 
-Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo de Práticas em Informática (NPI), empresa júnior dos cursos de computação da UniFil. Gosto de aprender na prática, desenvolver projetos e explorar novas tecnologias, sempre buscando evoluir e ganhar experiência na área.
+I'm currently part of two AI research groups and the Núcleo de Práticas de Informática (NPI), the junior enterprise for computing courses at UniFil. I enjoy learning by doing, developing projects, and exploring new technologies while continuously improving my skills and gaining experience in tech.
 
-- 🎓 Cursando Engenharia de Software
-- 💻 Estudando desenvolvimento de software
-- 🎯 Buscando oportunidades para desenvolver minhas habilidades
-- 📫 [Entre em contato comigo](#contato)
+- 🎓 Software Engineering student
+- 💻 Learning software development
+- 🎯 Looking for opportunities to develop my skills
+- 📫 [Reach me](#contact)
 
 <br/>
 
-## `> tecnologias`
+## `> technologies`
 
 <div align="center">
 
@@ -39,21 +39,21 @@ Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo 
 
 <br/>
 
-## `> projetos`
+## `> projects`
 
 <div align="center">
 
-### 🚧 Em construção
+### 🚧 Coming soon
 
-<p>Novos projetos e aplicações estão sendo desenvolvidos e serão adicionados aqui em breve!</p>
+<p>New projects and applications are currently being developed and will be added here soon!</p>
 
-<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-1E3A5F?style=for-the-badge" alt="Projetos em desenvolvimento" />
+<img src="https://img.shields.io/badge/Status-In%20development-1E3A5F?style=for-the-badge" alt="Projects in development" />
 
 </div>
 
 <br/>
 
-## `> estatísticas`
+## `> statistics`
 
 <div align="center">
 
@@ -73,7 +73,7 @@ Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo 
 
 <br/>
 
-## `> troféus`
+## `> trophies`
 
 <div align="center">
 
@@ -83,14 +83,14 @@ Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo 
 
 <br/>
 
-## `> contribuições`
+## `> contributions`
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" width="100%" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-contribution-grid-snake.svg">
+  <img align="center" width="100%" alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/WillianKenzo/WillianKenzo/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
@@ -106,9 +106,9 @@ Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo 
 
 <br/>
 
-<a id="contato"></a>
+<a id="contact"></a>
 
-## `> contato`
+## `> contact`
 
 <div align="center">
 
@@ -122,8 +122,8 @@ Atualmente, participo de dois grupos de pesquisa em IA e faço parte do Núcleo 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:1E3A5F,100:0B1426&section=footer&reversal=true&text=Obrigado%20pela%20visita&fontColor=9FB4CE&fontSize=18&fontAlignY=68" width="100%" alt="Rodapé" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:1E3A5F,100:0B1426&section=footer&reversal=true&text=Thanks%20for%20visiting&fontColor=9FB4CE&fontSize=18&fontAlignY=68" width="100%" alt="Footer" />
 
-<sub>feito por Willian Kenzo Sant'Anna</sub>
+<sub>made by Willian Kenzo Sant'Anna</sub>
 
 </div>
